@@ -1,1 +1,1 @@
-let size = 18;
+let size = 10;
